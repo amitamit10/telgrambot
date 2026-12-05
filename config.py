@@ -1,2 +1,2 @@
-BOT_TOKEN = "REDACTED_TELEGRAM_TOKEN"
+BOT_TOKEN = "your bot token"
 #api key here
